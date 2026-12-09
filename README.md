@@ -4,7 +4,7 @@ Bachelor of Statistical Data Science Student @ ISI Kolkata | Interested in ML, A
 
 ## Technical Skills
 
-- Languages: Python, C++, R, SQL
+- Languages: Python, C++, R, SQL, Julia
 - Libraries:  Scikit-Learn, PyTorch, NumPy, Pandas, Matplotlib, Seaborn, CVXPY, SciPy, Statsmodels
 - Tools : FastAPI, Git, Jupyter Notebooks, Render, Postman
 
@@ -16,8 +16,7 @@ Bachelor of Statistical Data Science Student @ ISI Kolkata | Interested in ML, A
 - Machine Learning
 - Deep Learning & AI Research
 - Applied AI Systems (RAG, LLM Pipelines)
-- Financial Data Science, Forecasting & Predictive Analytics
-- Data Science & Analytics
+- Data Science, Forecasting & Predictive Analytics
 - Probabilistic ML
   
 
